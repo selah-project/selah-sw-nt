@@ -1,0 +1,213 @@
+{:lang :sw,
+ :book :1-timothy,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (morphgnt word-per-line 1.4) — one gloss per token",
+ :model "glm-5.3",
+ :verses
+ {1
+  [["Παρακαλῶ" "Naomba"]
+   ["οὖν" "basi"]
+   ["πρῶτον" "kwanza kabisa"]
+   ["πάντων" "ya yote"]
+   ["ποιεῖσθαι" "kufanya"]
+   ["δεήσεις," "maombi"]
+   ["προσευχάς," "maombi ya kuabudu"]
+   ["ἐντεύξεις," "maombi ya uombezi"]
+   ["εὐχαριστίας," "madhikriri ya shukrani"]
+   ["ὑπὲρ" "kwa ajili ya"]
+   ["πάντων" "watu wote"]
+   ["ἀνθρώπων," "wa binadamu"]],
+  2
+  [["ὑπὲρ" "kwa ajili ya"]
+   ["βασιλέων" "wafalme"]
+   ["καὶ" "na"]
+   ["πάντων" "wote"]
+   ["τῶν" "[kif.]"]
+   ["ἐν" "katika"]
+   ["ὑπεροχῇ" "cheo cha juu"]
+   ["ὄντων," "waliokuwepo"]
+   ["ἵνα" "ili"]
+   ["ἤρεμον" "tulale"]
+   ["καὶ" "na"]
+   ["ἡσύχιον" "amani"]
+   ["βίον" "maisha"]
+   ["διάγωμεν" "tupite"]
+   ["ἐν" "katika"]
+   ["πάσῃ" "kila"]
+   ["εὐσεβείᾳ" "uchu wa Mungu"]
+   ["καὶ" "na"]
+   ["σεμνότητι." "heshima"]],
+  3
+  [["τοῦτο" "hili"]
+   ["καλὸν" "zuri"]
+   ["καὶ" "na"]
+   ["ἀπόδεκτον" "linalokubalika"]
+   ["ἐνώπιον" "mbele za"]
+   ["τοῦ" "[kif.]"]
+   ["σωτῆρος" "Mwokozi"]
+   ["ἡμῶν" "wetu"]
+   ["θεοῦ," "Mungu"]],
+  4
+  [["ὃς" "ambaye"]
+   ["πάντας" "watu wote"]
+   ["ἀνθρώπους" "binadamu"]
+   ["θέλει" "anataka"]
+   ["σωθῆναι" "wokovu"]
+   ["καὶ" "na"]
+   ["εἰς" "kwenye"]
+   ["ἐπίγνωσιν" "ujuzi kamili"]
+   ["ἀληθείας" "wa kweli"]
+   ["ἐλθεῖν." "kufika"]],
+  5
+  [["εἷς" "Mmoja"]
+   ["γὰρ" "maana"]
+   ["θεός," "Mungu"]
+   ["εἷς" "mmoja"]
+   ["καὶ" "na"]
+   ["μεσίτης" "Mwangalizi"]
+   ["θεοῦ" "wa Mungu"]
+   ["καὶ" "na"]
+   ["ἀνθρώπων," "binadamu"]
+   ["ἄνθρωπος" "mtu"]
+   ["Χριστὸς" "Kristo"]
+   ["Ἰησοῦς," "Yesu"]],
+  6
+  [["ὁ" "[kif.]"]
+   ["δοὺς" "aliyetoa"]
+   ["ἑαυτὸν" "nafsi yake"]
+   ["ἀντίλυτρον" "fidia"]
+   ["ὑπὲρ" "kwa ajili ya"]
+   ["πάντων," "watu wote"]
+   ["τὸ" "[kif.]"]
+   ["μαρτύριον" "ushahidi"]
+   ["καιροῖς" "nyakati"]
+   ["ἰδίοις·" "zake wenyewe"]],
+  7
+  [["εἰς" "kwa"]
+   ["ὃ" "ambayo"]
+   ["ἐτέθην" "naliwekwa"]
+   ["ἐγὼ" "mimi"]
+   ["κῆρυξ" "mhubiri"]
+   ["καὶ" "na"]
+   ["ἀπόστολος" "mitume"]
+   ["ἀλήθειαν" "kweli"]
+   ["λέγω," "nasema"]
+   ["οὐ" "si"]
+   ["ψεύδομαι" "nasedania"]
+   ["διδάσκαλος" "mwalimu"]
+   ["ἐθνῶν" "wa mataifa"]
+   ["ἐν" "katika"]
+   ["πίστει" "imani"]
+   ["καὶ" "na"]
+   ["ἀληθείᾳ." "kweli"]],
+  8
+  [["Βούλομαι" "Nitaka"]
+   ["οὖν" "basi"]
+   ["προσεύχεσθαι" "kutuhu"]
+   ["τοὺς" "[kif.]"]
+   ["ἄνδρας" "wanaume"]
+   ["ἐν" "katika"]
+   ["παντὶ" "kila"]
+   ["τόπῳ," "mahali"]
+   ["ἐπαίροντας" "kuinua"]
+   ["ὁσίους" "wenye utakatifu"]
+   ["χεῖρας" "mikono"]
+   ["χωρὶς" "bila"]
+   ["ὀργῆς" "hasira"]
+   ["καὶ" "na"]
+   ["διαλογισμοῦ·" "mawazo yanayotatanisha"]],
+  9
+  [["ὡσαύτως" "Vivyo hivyo"]
+   ["καὶ" "na"]
+   ["γυναῖκας" "wanawake"]
+   ["ἐν" "katika"]
+   ["καταστολῇ" "mavazi"]
+   ["κοσμίῳ" "yenye mwiko"]
+   ["μετὰ" "pamoja na"]
+   ["αἰδοῦς" "stara"]
+   ["καὶ" "na"]
+   ["σωφροσύνης" "kiasi"]
+   ["κοσμεῖν" "kujipamba"]
+   ["ἑαυτάς," "nafsi zao"]
+   ["μὴ" "isi"]
+   ["ἐν" "katika"]
+   ["πλέγμασιν" "nyuma za nywele"]
+   ["καὶ" "na"]
+   ["χρυσῷ" "dhahabu"]
+   ["ἢ" "au"]
+   ["μαργαρίταις" "lulu"]
+   ["ἢ" "au"]
+   ["ἱματισμῷ" "nguo"]
+   ["πολυτελεῖ," "za gharama kubwa"]],
+  10
+  [["ἀλλ'" "bali"]
+   ["ὃ" "ambacho"]
+   ["πρέπει" "inawapasa"]
+   ["γυναιξὶν" "wanawake"]
+   ["ἐπαγγελλομέναις" "wanaojiapia"]
+   ["θεοσέβειαν," "ucha wa Mungu"]
+   ["δι'" "kwa"]
+   ["ἔργων" "matendo"]
+   ["ἀγαθῶν." "mema"]],
+  11
+  [["Γυνὴ" "Mwanamke"]
+   ["ἐν" "katika"]
+   ["ἡσυχίᾳ" "utulivu"]
+   ["μανθανέτω" "ajifunze"]
+   ["ἐν" "katika"]
+   ["πάσῃ" "kila"]
+   ["ὑποταγῇ·" "kutii"]],
+  12
+  [["διδάσκειν" "kufundisha"]
+   ["δὲ" "bali"]
+   ["γυναικὶ" "mwanamke"]
+   ["οὐκ" "si"]
+   ["ἐπιτρέπω," "naruhusu"]
+   ["οὐδὲ" "wala"]
+   ["αὐθεντεῖν" "kutawala"]
+   ["ἀνδρός," "wa mwanamume"]
+   ["ἀλλ'" "bali"]
+   ["εἶναι" "kuwa"]
+   ["ἐν" "katika"]
+   ["ἡσυχίᾳ." "utulivu"]],
+  13
+  [["Ἀδὰμ" "Adamu"]
+   ["γὰρ" "maana"]
+   ["πρῶτος" "kwanza"]
+   ["ἐπλάσθη," "aliumbwa"]
+   ["εἶτα" "kisha"]
+   ["Εὔα·" "Eva"]],
+  14
+  [["καὶ" "na"]
+   ["Ἀδὰμ" "Adamu"]
+   ["οὐκ" "hapakuwa"]
+   ["ἠπατήθη," "amedanganywa"]
+   ["ἡ" "[kif.]"]
+   ["δὲ" "bali"]
+   ["γυνὴ" "mwanamke"]
+   ["ἐξαπατηθεῖσα" "amedanganywa kabisa"]
+   ["ἐν" "katika"]
+   ["παραβάσει" "kiuki"]
+   ["γέγονεν," "amekuwa"]],
+  15
+  [["σωθήσεται" "ataokolewa"]
+   ["δὲ" "lakini"]
+   ["διὰ" "kwa njia ya"]
+   ["τῆς" "[kif.]"]
+   ["τεκνογονίας," "kujifungua"]
+   ["ἐὰν" "ikiwa"]
+   ["μείνωσιν" "wataendelea"]
+   ["ἐν" "katika"]
+   ["πίστει" "imani"]
+   ["καὶ" "na"]
+   ["ἀγάπῃ" "upendo"]
+   ["καὶ" "na"]
+   ["ἁγιασμῷ" "utakaso"]
+   ["μετὰ" "pamoja na"]
+   ["σωφροσύνης." "kiasi"]]},
+ :sweep
+ [{:step :article-mark,
+   :at "2026-10-13T15:54:44.407613557Z",
+   :mark "[kif.]",
+   :folded 7}]}
